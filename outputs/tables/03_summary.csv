@@ -1,0 +1,14 @@
+﻿Nhóm,Chỉ tiêu,Kết quả
+Tiến độ,P(hoàn thành ≤ 25/12) – chỉ bất định / có rủi ro,8% / 1%
+Tiến độ,Ngày hoàn thành P80 (có rủi ro),15/01/2027
+Tiến độ,PERT cổ điển μ / P(≤ 80 ngày),82.4 ngày / 11%
+Tiến độ,Dự trữ tiến độ cần để đạt P80,14.7 ngày làm việc
+Chi phí,Dự phòng cần ở P80 / đã duyệt,126.5 / 124.4 tr
+Chi phí,Mức tin cậy của ngân sách 900 tr,79%
+Rủi ro,Tổng EMV chi phí rủi ro dự án,51.6 tr
+EVM 13/11,SPI / CPI / SPI(t),0.965 / 0.939 / 0.945
+EVM 13/11,EAC (BAC/CPI) / VAC,826.2 / -50.6 tr
+EVM 13/11,Dự báo kết thúc (CPM / Earned Schedule),31/12/2026 / 01/01/2027
+Phục hồi,Chi phí rút ngắn để kịp 25/12 / EAC sau phục hồi,16.5 / 842.7 tr
+Tài chính,NPV 5 năm / IRR / B/C,"7,624 tr / 120% / 2.48"
+Tài chính,Hoàn vốn có chiết khấu / tỷ lệ thành công hòa vốn,1.62 năm / 10.1%

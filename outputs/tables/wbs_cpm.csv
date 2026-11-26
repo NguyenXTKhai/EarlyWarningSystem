@@ -1,0 +1,56 @@
+﻿WBS,Name,Dur,ES,EF,Slack,Start,Finish,Critical
+1.1,Xác định business case và phân tích sơ bộ dữ liệu,3.0,0.0,3.0,0.0,2026-09-07,2026-09-09,True
+1.2,Xây dựng điều lệ dự án (Project Charter),2.0,3.0,5.0,0.0,2026-09-10,2026-09-11,True
+1.3,Xác định và phân tích các bên liên quan,2.0,3.0,5.0,0.0,2026-09-10,2026-09-11,True
+1.4,M0 – Phê duyệt điều lệ dự án,0.0,5.0,5.0,0.0,2026-09-11,2026-09-11,True
+2.1,Họp khởi động dự án (kick-off),1.0,5.0,6.0,0.0,2026-09-14,2026-09-14,True
+2.2,Xác định phạm vi chi tiết và lập WBS,3.0,6.0,9.0,0.0,2026-09-15,2026-09-17,True
+2.3,Lập lịch trình và phân bổ nguồn lực,2.0,9.0,11.0,0.0,2026-09-18,2026-09-21,True
+2.4,Lập ngân sách và đường cơ sở chi phí,2.0,11.0,13.0,0.0,2026-09-22,2026-09-23,True
+2.5,Lập kế hoạch quản lý rủi ro và chất lượng,2.0,9.0,11.0,2.0,2026-09-18,2026-09-21,False
+2.6,Lập kế hoạch truyền thông và tham gia của các bên,2.0,9.0,11.0,2.0,2026-09-18,2026-09-21,False
+2.7,Đánh giá tác động dữ liệu cá nhân và thỏa thuận chia sẻ dữ liệu,4.0,9.0,13.0,0.0,2026-09-18,2026-09-23,True
+2.8,Rà soát và phê duyệt kế hoạch dự án,2.0,13.0,15.0,0.0,2026-09-24,2026-09-25,True
+2.9,M1 – Phê duyệt kế hoạch dự án (baseline),0.0,15.0,15.0,0.0,2026-09-25,2026-09-25,True
+3.1,Khảo sát nhu cầu cố vấn học tập và Phòng CTSV,4.0,15.0,19.0,10.0,2026-09-28,2026-10-01,False
+3.2,Đặc tả yêu cầu phần mềm (SRS),4.0,19.0,23.0,10.0,2026-10-02,2026-10-07,False
+3.3,Thiết kế kiến trúc và phương án tích hợp,4.0,23.0,27.0,10.0,2026-10-08,2026-10-13,False
+3.4,Thiết kế giao diện dashboard (UI/UX),4.0,23.0,27.0,13.0,2026-10-08,2026-10-13,False
+3.5,Thiết kế quy trình can thiệp,5.0,19.0,24.0,56.0,2026-10-02,2026-10-08,False
+4.1,"Thu thập và trích xuất dữ liệu đào tạo, tài chính",4.0,15.0,19.0,0.0,2026-09-28,2026-10-01,True
+4.2,Làm sạch và chuẩn hóa dữ liệu,4.0,19.0,23.0,0.0,2026-10-02,2026-10-07,True
+4.3,Phân tích khám phá dữ liệu (EDA),3.0,23.0,26.0,0.0,2026-10-08,2026-10-12,True
+4.4,"Xây dựng đặc trưng theo 3 mốc T0, T1, T2",3.0,26.0,29.0,0.0,2026-10-13,2026-10-15,True
+4.5,Xây dựng quy trình ETL tự động,5.0,23.0,28.0,1.0,2026-10-08,2026-10-14,False
+4.6,Rà soát chất lượng dữ liệu,1.0,29.0,30.0,0.0,2026-10-16,2026-10-16,True
+4.7,M2 – Hoàn tất dữ liệu và phân tích khám phá,0.0,30.0,30.0,0.0,2026-10-16,2026-10-16,True
+5.1,Mô hình cơ sở và so sánh thuật toán,4.0,30.0,34.0,0.0,2026-10-19,2026-10-22,True
+5.2,Xử lý mất cân bằng lớp và tinh chỉnh siêu tham số,4.0,34.0,38.0,0.0,2026-10-23,2026-10-28,True
+5.3,Chọn ngưỡng cảnh báo theo chi phí – lợi ích,2.0,38.0,40.0,0.0,2026-10-29,2026-10-30,True
+5.4,Giải thích mô hình bằng SHAP,2.0,38.0,40.0,0.0,2026-10-29,2026-10-30,True
+5.5,Đánh giá độc lập và báo cáo mô hình,3.0,40.0,43.0,0.0,2026-11-02,2026-11-04,True
+5.6,Rà soát và phê duyệt mô hình,2.0,43.0,45.0,0.0,2026-11-05,2026-11-06,True
+5.7,M3 – Mô hình đạt tiêu chí nghiệm thu,0.0,45.0,45.0,0.0,2026-11-06,2026-11-06,True
+6.1,Chuẩn bị hạ tầng máy chủ và môi trường,3.0,28.0,31.0,9.0,2026-10-15,2026-10-19,False
+6.2,Phát triển dashboard cảnh báo,10.0,31.0,41.0,9.0,2026-10-20,2026-11-02,False
+6.3,Phát triển dịch vụ dự đoán (API),5.0,45.0,50.0,0.0,2026-11-09,2026-11-13,True
+6.4,Tích hợp với phần mềm quản lý đào tạo và tài chính,6.0,50.0,56.0,0.0,2026-11-16,2026-11-23,True
+6.5,Phân quyền và bảo mật dữ liệu,3.0,56.0,59.0,0.0,2026-11-24,2026-11-26,True
+6.6,Rà soát kỹ thuật hệ thống,1.0,59.0,60.0,0.0,2026-11-27,2026-11-27,True
+6.7,M4 – Hoàn tất hệ thống,0.0,60.0,60.0,0.0,2026-11-27,2026-11-27,True
+7.1,Lập kế hoạch và kịch bản kiểm thử,4.0,23.0,27.0,33.0,2026-10-08,2026-10-13,False
+7.2,"Kiểm thử chức năng, hiệu năng và bảo mật",4.0,60.0,64.0,0.0,2026-11-30,2026-12-03,True
+7.3,Sửa lỗi,2.0,64.0,66.0,0.0,2026-12-04,2026-12-07,True
+7.4,Xây dựng tài liệu hướng dẫn sử dụng,3.0,60.0,63.0,3.0,2026-11-30,2026-12-02,False
+7.5,Đào tạo cố vấn học tập,2.0,66.0,68.0,0.0,2026-12-08,2026-12-09,True
+7.6,Nghiệm thu người dùng (UAT),2.0,68.0,70.0,0.0,2026-12-10,2026-12-11,True
+7.7,M5 – Nghiệm thu người dùng đạt,0.0,70.0,70.0,0.0,2026-12-11,2026-12-11,True
+8.1,Thí điểm tại một khoa,3.0,70.0,73.0,0.0,2026-12-14,2026-12-16,True
+8.2,Đánh giá kết quả thí điểm và điều chỉnh,1.0,73.0,74.0,0.0,2026-12-17,2026-12-17,True
+8.3,Go-live toàn trường và truyền thông,1.0,74.0,75.0,0.0,2026-12-18,2026-12-18,True
+8.4,M6 – Go-live toàn trường,0.0,75.0,75.0,0.0,2026-12-18,2026-12-18,True
+8.5,Chuyển giao vận hành và tài liệu vận hành,3.0,75.0,78.0,0.0,2026-12-21,2026-12-23,True
+9.1,Nghiệm thu và bàn giao sản phẩm,1.0,78.0,79.0,0.0,2026-12-24,2026-12-24,True
+9.2,Tổng kết bài học kinh nghiệm và báo cáo đóng dự án,1.0,79.0,80.0,0.0,2026-12-25,2026-12-25,True
+9.3,M7 – Đóng dự án,0.0,80.0,80.0,0.0,2026-12-25,2026-12-25,True
+10.1,"Giám sát, kiểm soát và báo cáo dự án (theo tuần)",60.0,15.0,75.0,5.0,2026-09-28,2026-12-18,False

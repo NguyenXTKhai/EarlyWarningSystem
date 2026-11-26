@@ -1,0 +1,15 @@
+﻿Nội dung,Mục đích,Đối tượng,Kênh,Tần suất,Phụ trách,Lưu trữ
+Họp khởi động dự án,"Thống nhất mục tiêu, phạm vi, vai trò, cách làm việc",S02 S03 S04 S05 S06 S11 S14,"Họp trực tiếp, slide","Một lần, 14/09 (2.1)",PM,"Biên bản, slide kick-off"
+Họp nhanh đội dự án (stand-up),"Đồng bộ công việc, phát hiện vướng mắc sớm",S14,Trực tuyến 15 phút,Hằng ngày,PM,Bảng công việc (task board)
+Báo cáo tình hình dự án,"Tiến độ, chi phí (SPI, CPI, EAC), rủi ro, vấn đề, quyết định cần đưa ra",S02 S14,Email + dashboard dự án,"Hằng tuần, chiều thứ Sáu",PM,"Báo cáo tuần, file .mpp cập nhật"
+Họp Ban chỉ đạo,"Phê duyệt mốc, thay đổi vượt thẩm quyền, xử lý rủi ro mức Cao",S01 S02 S03 S05,"Họp trực tiếp, báo cáo 1 trang","Hằng tháng và tại M1, M3, M5",Nhà tài trợ / PM,"Biên bản, nghị quyết"
+Rà soát và phê duyệt mốc (phase gate),"Nghiệm thu sản phẩm của giai đoạn, quyết định chuyển giai đoạn",S02 S03 S04 S14,"Họp rà soát, demo",Tại mỗi mốc M0–M7,PM,Phiếu nghiệm thu mốc
+Báo cáo tài chính dự án,"Giải ngân so với đường cơ sở, sử dụng dự phòng",S05 S02,Biểu mẫu tài chính,Hằng tháng,PM,"Báo cáo chi phí, EVM"
+Hội thảo khảo sát yêu cầu,"Thu thập nhu cầu cảnh báo, quy trình can thiệp",S03 S04 S07 S08,"Hội thảo, phỏng vấn, khảo sát trực tuyến",Tuần 4 (3.1),BA,"Biên bản khảo sát, SRS"
+Tham vấn bảo vệ dữ liệu cá nhân,"Đánh giá tác động (DPIA), điều khoản chia sẻ dữ liệu",S11 S03 S05,"Văn bản, họp chuyên đề",Tuần 2–3 (2.7) và trước Go-live,PM,"Hồ sơ DPIA, thỏa thuận"
+Họp kỹ thuật tích hợp,"Phạm vi API, lịch tích hợp, xử lý sự cố",S06 S12 S14,"Trực tuyến, ticket",Hằng tuần trong giai đoạn 6,DE / DEV,"Biên bản, nhật ký vấn đề"
+Bản tin dự án,"Thông báo tiến độ, lợi ích, lịch tham gia khảo sát/đào tạo",S07 S08 S10,"Email, cổng thông tin nội bộ",Hai tuần một lần,CTSV,Bản tin lưu trên cổng
+Đào tạo và hướng dẫn sử dụng,"Cố vấn dùng được dashboard, hiểu giải thích SHAP và quy trình can thiệp",S07 S04 S08,"Lớp tập huấn, video, tài liệu",Tuần 14 (7.5) và trước Go-live,DS / CTSV,"Tài liệu, danh sách tham dự"
+Truyền thông Go-live,"Giới thiệu chương trình hỗ trợ sớm, cam kết bảo mật, không gắn nhãn",S09 S10 S13 S01,"Website, email sinh viên, fanpage, thư phụ huynh",Tuần 15 (8.3),CTSV / Nhà tài trợ,"Thông cáo, FAQ"
+Báo cáo vấn đề và leo thang,Xử lý vấn đề vượt thẩm quyền theo quy trình leo thang,S02 S14,Điện thoại / email khẩn,"Khi phát sinh, trong 24 giờ",PM,Nhật ký vấn đề
+Báo cáo đóng dự án,"Kết quả so với mục tiêu, bài học kinh nghiệm, bàn giao",S01 S02 S03 S04 S06 S14,"Báo cáo, họp tổng kết","Một lần, 25/12 (9.2)",PM,Báo cáo đóng dự án

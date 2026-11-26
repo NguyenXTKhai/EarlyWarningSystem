@@ -1,0 +1,38 @@
+﻿WBS,Name,PctComplete,ActualStart,ActualFinish,ActualDuration,FixedCost
+1.1,Xác định business case và phân tích sơ bộ dữ liệu,100,2026-09-07,2026-09-09,3.0,0.0
+1.2,Xây dựng điều lệ dự án (Project Charter),100,2026-09-10,2026-09-11,2.0,0.0
+1.3,Xác định và phân tích các bên liên quan,100,2026-09-10,2026-09-11,2.0,0.0
+1.4,M0 – Phê duyệt điều lệ dự án,100,2026-09-14,,0.0,0.0
+2.1,Họp khởi động dự án (kick-off),100,2026-09-14,2026-09-14,1.0,0.0
+2.2,Xác định phạm vi chi tiết và lập WBS,100,2026-09-15,2026-09-17,3.0,0.0
+2.3,Lập lịch trình và phân bổ nguồn lực,100,2026-09-18,2026-09-21,2.0,0.0
+2.4,Lập ngân sách và đường cơ sở chi phí,100,2026-09-22,2026-09-23,2.0,0.0
+2.5,Lập kế hoạch quản lý rủi ro và chất lượng,100,2026-09-18,2026-09-21,2.0,0.0
+2.6,Lập kế hoạch truyền thông và tham gia của các bên,100,2026-09-18,2026-09-21,2.0,0.0
+2.7,Đánh giá tác động dữ liệu cá nhân và thỏa thuận chia sẻ dữ liệu,100,2026-09-18,2026-09-23,4.0,0.0
+2.8,Rà soát và phê duyệt kế hoạch dự án,100,2026-09-24,2026-09-25,2.0,0.0
+2.9,M1 – Phê duyệt kế hoạch dự án (baseline),100,2026-09-28,,0.0,0.0
+3.1,Khảo sát nhu cầu cố vấn học tập và Phòng CTSV,100,2026-09-28,2026-10-01,4.0,0.0
+3.2,Đặc tả yêu cầu phần mềm (SRS),100,2026-10-02,2026-10-07,4.0,0.0
+3.3,Thiết kế kiến trúc và phương án tích hợp,100,2026-10-08,2026-10-13,4.0,0.0
+3.4,Thiết kế giao diện dashboard (UI/UX),100,2026-10-08,2026-10-13,4.0,0.0
+3.5,Thiết kế quy trình can thiệp,100,2026-10-02,2026-10-08,5.0,0.0
+4.1,"Thu thập và trích xuất dữ liệu đào tạo, tài chính",100,2026-09-28,2026-10-01,4.0,0.0
+4.2,Làm sạch và chuẩn hóa dữ liệu,100,2026-10-02,2026-10-12,7.0,0.0
+4.3,Phân tích khám phá dữ liệu (EDA),100,2026-10-13,2026-10-15,3.0,0.0
+4.4,"Xây dựng đặc trưng theo 3 mốc T0, T1, T2",100,2026-10-16,2026-10-20,3.0,0.0
+4.5,Xây dựng quy trình ETL tự động,100,2026-10-13,2026-10-19,5.0,0.0
+4.6,Rà soát chất lượng dữ liệu,100,2026-10-21,2026-10-21,1.0,0.0
+4.7,M2 – Hoàn tất dữ liệu và phân tích khám phá,100,2026-10-22,,0.0,0.0
+5.1,Mô hình cơ sở và so sánh thuật toán,100,2026-10-22,2026-10-27,4.0,0.0
+5.2,Xử lý mất cân bằng lớp và tinh chỉnh siêu tham số,100,2026-10-28,2026-11-03,5.0,0.0
+5.3,Chọn ngưỡng cảnh báo theo chi phí – lợi ích,100,2026-11-04,2026-11-05,2.0,0.0
+5.4,Giải thích mô hình bằng SHAP,100,2026-11-04,2026-11-05,2.0,0.0
+5.5,Đánh giá độc lập và báo cáo mô hình,100,2026-11-06,2026-11-10,3.0,0.0
+5.6,Rà soát và phê duyệt mô hình,100,2026-11-11,2026-11-12,2.0,0.0
+5.7,M3 – Mô hình đạt tiêu chí nghiệm thu,100,2026-11-13,,0.0,0.0
+6.1,Chuẩn bị hạ tầng máy chủ và môi trường,100,2026-10-20,2026-10-23,4.0,92000000.0
+6.2,Phát triển dashboard cảnh báo,100,2026-10-26,2026-11-06,10.0,0.0
+6.3,Phát triển dịch vụ dự đoán (API),20,2026-11-13,,,0.0
+7.1,Lập kế hoạch và kịch bản kiểm thử,100,2026-10-08,2026-10-13,4.0,0.0
+10.1,"Giám sát, kiểm soát và báo cáo dự án (theo tuần)",58,2026-09-28,,,20000000.0

@@ -1,0 +1,8 @@
+﻿Biến,Giá trị bất lợi,Giá trị thuận lợi,NPV bất lợi (tr),NPV thuận lợi (tr),Biên độ
+Chi phí vận hành/năm,250 tr,100 tr,7245.1,7813.7,568.6
+Suất chiết khấu,14%,8%,6584.2,8218.6,1634.5
+Mức độ áp dụng năm 1,30%,90%,6684.5,8563.8,1879.2
+Recall mô hình T1,0.75,0.88,6476.1,8492.9,2016.9
+Chi phí can thiệp/SV cảnh báo,4.5 tr,2 tr,5778.6,8854.5,3075.9
+Học phí/năm,20 tr,30 tr,5067.4,10180.9,5113.5
+Tỷ lệ can thiệp thành công,15%,35%,2510.6,12737.7,10227.0

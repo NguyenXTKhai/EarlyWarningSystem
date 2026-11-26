@@ -1,0 +1,19 @@
+﻿Chỉ số,Giá trị,Diễn giải
+PV (BCWS),510.8266666666667,Giá trị kế hoạch đến 13/11
+EV (BCWP),492.8,Giá trị thu được
+AC (ACWP),524.96,Chi phí thực tế
+SV = EV − PV,-18.026666666666685,< 0: chậm tiến độ
+CV = EV − AC,-32.16,< 0: vượt chi phí
+SPI = EV/PV,0.9647107955731885,
+CPI = EV/AC,0.9387381895763487,
+BAC,775.56,Ngân sách tại hoàn thành
+EAC = BAC/CPI,826.1728441558441,Hiệu suất chi phí giữ nguyên
+EAC = AC + (BAC − EV),807.72,Sai lệch là đột xuất
+EAC = AC + (BAC − EV)/(CPI·SPI),837.191236074099,Cả chi phí và tiến độ ảnh hưởng
+ETC = EAC − AC,301.2128441558441,Theo EAC = BAC/CPI
+VAC = BAC − EAC,-50.612844155844094,
+TCPI (BAC),1.1283320031923383,Hiệu suất cần đạt để về đích đúng BAC
+Earned Schedule ES(t) (ngày),47.24081632653061,Tương ứng 11/11/2026
+SPI(t) = ES/AT,0.9448163265306122,AT = 50 ngày
+IEAC(t) = SAC/SPI(t) (ngày),84.67254190426819,Dự báo kết thúc 01/01/2027
+Dự báo theo mạng CPM (ngày),84.0,Kết thúc 31/12/2026

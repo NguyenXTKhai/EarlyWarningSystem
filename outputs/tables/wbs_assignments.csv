@@ -1,0 +1,108 @@
+﻿WBS,Task,Resource,Units,Work_h,Cost
+1.1,Xác định business case và phân tích sơ bộ dữ liệu,Quản lý dự án,0.5,12.0,5400000.0
+1.1,Xác định business case và phân tích sơ bộ dữ liệu,Business Analyst,1.0,24.0,8400000.0
+1.2,Xây dựng điều lệ dự án (Project Charter),Quản lý dự án,1.0,16.0,7200000.0
+1.2,Xây dựng điều lệ dự án (Project Charter),Business Analyst,0.5,8.0,2800000.0
+1.3,Xác định và phân tích các bên liên quan,Business Analyst,0.5,8.0,2800000.0
+1.4,M0 – Phê duyệt điều lệ dự án,Nhà tài trợ,1.0,0.0,0.0
+2.1,Họp khởi động dự án (kick-off),Quản lý dự án,1.0,8.0,3600000.0
+2.1,Họp khởi động dự án (kick-off),Business Analyst,1.0,8.0,2800000.0
+2.1,Họp khởi động dự án (kick-off),Data Engineer,1.0,8.0,3040000.0
+2.1,Họp khởi động dự án (kick-off),Data Scientist,1.0,8.0,3200000.0
+2.1,Họp khởi động dự án (kick-off),Lập trình viên,1.0,8.0,2800000.0
+2.1,Họp khởi động dự án (kick-off),Kiểm thử viên,1.0,8.0,2240000.0
+2.1,Họp khởi động dự án (kick-off),Chuyên viên CTSV,1.0,8.0,1840000.0
+2.1,Họp khởi động dự án (kick-off),Nhà tài trợ,1.0,8.0,0.0
+2.2,Xác định phạm vi chi tiết và lập WBS,Quản lý dự án,1.0,24.0,10800000.0
+2.2,Xác định phạm vi chi tiết và lập WBS,Business Analyst,1.0,24.0,8400000.0
+2.3,Lập lịch trình và phân bổ nguồn lực,Quản lý dự án,1.0,16.0,7200000.0
+2.4,Lập ngân sách và đường cơ sở chi phí,Quản lý dự án,1.0,16.0,7200000.0
+2.5,Lập kế hoạch quản lý rủi ro và chất lượng,Business Analyst,0.5,8.0,2800000.0
+2.5,Lập kế hoạch quản lý rủi ro và chất lượng,Kiểm thử viên,0.5,8.0,2240000.0
+2.6,Lập kế hoạch truyền thông và tham gia của các bên,Chuyên viên CTSV,1.0,16.0,3680000.0
+2.7,Đánh giá tác động dữ liệu cá nhân và thỏa thuận chia sẻ dữ liệu,Business Analyst,0.5,16.0,5600000.0
+2.7,Đánh giá tác động dữ liệu cá nhân và thỏa thuận chia sẻ dữ liệu,Data Engineer,0.5,16.0,6080000.0
+2.8,Rà soát và phê duyệt kế hoạch dự án,Quản lý dự án,1.0,16.0,7200000.0
+2.8,Rà soát và phê duyệt kế hoạch dự án,Nhà tài trợ,0.5,8.0,0.0
+2.9,M1 – Phê duyệt kế hoạch dự án (baseline),Nhà tài trợ,1.0,0.0,0.0
+3.1,Khảo sát nhu cầu cố vấn học tập và Phòng CTSV,Business Analyst,1.0,32.0,11200000.0
+3.1,Khảo sát nhu cầu cố vấn học tập và Phòng CTSV,Chuyên viên CTSV,0.5,16.0,3680000.0
+3.2,Đặc tả yêu cầu phần mềm (SRS),Business Analyst,1.0,32.0,11200000.0
+3.2,Đặc tả yêu cầu phần mềm (SRS),Quản lý dự án,0.25,8.0,3600000.0
+3.3,Thiết kế kiến trúc và phương án tích hợp,Data Engineer,0.25,8.0,3040000.0
+3.3,Thiết kế kiến trúc và phương án tích hợp,Lập trình viên,0.5,16.0,5600000.0
+3.4,Thiết kế giao diện dashboard (UI/UX),Lập trình viên,0.5,16.0,5600000.0
+3.4,Thiết kế giao diện dashboard (UI/UX),Business Analyst,0.5,16.0,5600000.0
+3.5,Thiết kế quy trình can thiệp,Chuyên viên CTSV,1.0,40.0,9200000.0
+4.1,"Thu thập và trích xuất dữ liệu đào tạo, tài chính",Data Engineer,1.0,32.0,12160000.0
+4.2,Làm sạch và chuẩn hóa dữ liệu,Data Engineer,1.0,32.0,12160000.0
+4.2,Làm sạch và chuẩn hóa dữ liệu,Data Scientist,0.5,16.0,6400000.0
+4.3,Phân tích khám phá dữ liệu (EDA),Data Scientist,1.0,24.0,9600000.0
+4.4,"Xây dựng đặc trưng theo 3 mốc T0, T1, T2",Data Scientist,1.0,24.0,9600000.0
+4.5,Xây dựng quy trình ETL tự động,Data Engineer,0.75,30.0,11400000.0
+4.6,Rà soát chất lượng dữ liệu,Data Scientist,1.0,8.0,3200000.0
+4.6,Rà soát chất lượng dữ liệu,Business Analyst,0.5,4.0,1400000.0
+4.6,Rà soát chất lượng dữ liệu,Kiểm thử viên,0.5,4.0,1120000.0
+5.1,Mô hình cơ sở và so sánh thuật toán,Data Scientist,1.0,32.0,12800000.0
+5.2,Xử lý mất cân bằng lớp và tinh chỉnh siêu tham số,Data Scientist,1.0,32.0,12800000.0
+5.3,Chọn ngưỡng cảnh báo theo chi phí – lợi ích,Data Scientist,0.5,8.0,3200000.0
+5.3,Chọn ngưỡng cảnh báo theo chi phí – lợi ích,Chuyên viên CTSV,0.5,8.0,1840000.0
+5.3,Chọn ngưỡng cảnh báo theo chi phí – lợi ích,Business Analyst,0.25,4.0,1400000.0
+5.4,Giải thích mô hình bằng SHAP,Data Scientist,0.5,8.0,3200000.0
+5.5,Đánh giá độc lập và báo cáo mô hình,Data Scientist,1.0,24.0,9600000.0
+5.5,Đánh giá độc lập và báo cáo mô hình,Kiểm thử viên,0.5,12.0,3360000.0
+5.6,Rà soát và phê duyệt mô hình,Data Scientist,0.5,8.0,3200000.0
+5.6,Rà soát và phê duyệt mô hình,Quản lý dự án,0.5,8.0,3600000.0
+5.6,Rà soát và phê duyệt mô hình,Nhà tài trợ,0.25,4.0,0.0
+5.7,M3 – Mô hình đạt tiêu chí nghiệm thu,Nhà tài trợ,1.0,0.0,0.0
+6.1,Chuẩn bị hạ tầng máy chủ và môi trường,Data Engineer,1.0,24.0,9120000.0
+6.2,Phát triển dashboard cảnh báo,Lập trình viên,1.0,80.0,28000000.0
+6.3,Phát triển dịch vụ dự đoán (API),Lập trình viên,1.0,40.0,14000000.0
+6.3,Phát triển dịch vụ dự đoán (API),Data Scientist,0.5,20.0,8000000.0
+6.4,Tích hợp với phần mềm quản lý đào tạo và tài chính,Data Engineer,1.0,48.0,18240000.0
+6.4,Tích hợp với phần mềm quản lý đào tạo và tài chính,Lập trình viên,1.0,48.0,16800000.0
+6.5,Phân quyền và bảo mật dữ liệu,Lập trình viên,1.0,24.0,8400000.0
+6.5,Phân quyền và bảo mật dữ liệu,Data Engineer,0.5,12.0,4560000.0
+6.6,Rà soát kỹ thuật hệ thống,Quản lý dự án,0.5,4.0,1800000.0
+6.6,Rà soát kỹ thuật hệ thống,Data Engineer,0.5,4.0,1520000.0
+6.6,Rà soát kỹ thuật hệ thống,Lập trình viên,0.5,4.0,1400000.0
+6.6,Rà soát kỹ thuật hệ thống,Kiểm thử viên,0.5,4.0,1120000.0
+7.1,Lập kế hoạch và kịch bản kiểm thử,Kiểm thử viên,1.0,32.0,8960000.0
+7.2,"Kiểm thử chức năng, hiệu năng và bảo mật",Kiểm thử viên,1.0,32.0,8960000.0
+7.2,"Kiểm thử chức năng, hiệu năng và bảo mật",Lập trình viên,0.5,16.0,5600000.0
+7.3,Sửa lỗi,Lập trình viên,1.0,16.0,5600000.0
+7.3,Sửa lỗi,Data Engineer,0.5,8.0,3040000.0
+7.4,Xây dựng tài liệu hướng dẫn sử dụng,Business Analyst,1.0,24.0,8400000.0
+7.4,Xây dựng tài liệu hướng dẫn sử dụng,Chuyên viên CTSV,0.5,12.0,2760000.0
+7.5,Đào tạo cố vấn học tập,Chuyên viên CTSV,1.0,16.0,3680000.0
+7.5,Đào tạo cố vấn học tập,Business Analyst,1.0,16.0,5600000.0
+7.5,Đào tạo cố vấn học tập,Data Scientist,0.5,8.0,3200000.0
+7.6,Nghiệm thu người dùng (UAT),Kiểm thử viên,1.0,16.0,4480000.0
+7.6,Nghiệm thu người dùng (UAT),Business Analyst,1.0,16.0,5600000.0
+7.6,Nghiệm thu người dùng (UAT),Chuyên viên CTSV,1.0,16.0,3680000.0
+7.7,M5 – Nghiệm thu người dùng đạt,Nhà tài trợ,1.0,0.0,0.0
+8.1,Thí điểm tại một khoa,Chuyên viên CTSV,1.0,24.0,5520000.0
+8.1,Thí điểm tại một khoa,Lập trình viên,0.5,12.0,4200000.0
+8.1,Thí điểm tại một khoa,Data Scientist,0.5,12.0,4800000.0
+8.1,Thí điểm tại một khoa,Business Analyst,0.5,12.0,4200000.0
+8.2,Đánh giá kết quả thí điểm và điều chỉnh,Data Scientist,1.0,8.0,3200000.0
+8.2,Đánh giá kết quả thí điểm và điều chỉnh,Business Analyst,1.0,8.0,2800000.0
+8.2,Đánh giá kết quả thí điểm và điều chỉnh,Quản lý dự án,0.5,4.0,1800000.0
+8.3,Go-live toàn trường và truyền thông,Data Engineer,1.0,8.0,3040000.0
+8.3,Go-live toàn trường và truyền thông,Lập trình viên,1.0,8.0,2800000.0
+8.3,Go-live toàn trường và truyền thông,Quản lý dự án,0.5,4.0,1800000.0
+8.3,Go-live toàn trường và truyền thông,Chuyên viên CTSV,1.0,8.0,1840000.0
+8.4,M6 – Go-live toàn trường,Nhà tài trợ,1.0,0.0,0.0
+8.5,Chuyển giao vận hành và tài liệu vận hành,Data Engineer,1.0,24.0,9120000.0
+8.5,Chuyển giao vận hành và tài liệu vận hành,Data Scientist,0.5,12.0,4800000.0
+9.1,Nghiệm thu và bàn giao sản phẩm,Quản lý dự án,1.0,8.0,3600000.0
+9.1,Nghiệm thu và bàn giao sản phẩm,Business Analyst,1.0,8.0,2800000.0
+9.1,Nghiệm thu và bàn giao sản phẩm,Nhà tài trợ,0.5,4.0,0.0
+9.2,Tổng kết bài học kinh nghiệm và báo cáo đóng dự án,Quản lý dự án,1.0,8.0,3600000.0
+9.2,Tổng kết bài học kinh nghiệm và báo cáo đóng dự án,Business Analyst,0.5,4.0,1400000.0
+9.2,Tổng kết bài học kinh nghiệm và báo cáo đóng dự án,Data Engineer,0.5,4.0,1520000.0
+9.2,Tổng kết bài học kinh nghiệm và báo cáo đóng dự án,Data Scientist,0.5,4.0,1600000.0
+9.2,Tổng kết bài học kinh nghiệm và báo cáo đóng dự án,Lập trình viên,0.5,4.0,1400000.0
+9.2,Tổng kết bài học kinh nghiệm và báo cáo đóng dự án,Kiểm thử viên,0.5,4.0,1120000.0
+9.3,M7 – Đóng dự án,Nhà tài trợ,1.0,0.0,0.0
+10.1,"Giám sát, kiểm soát và báo cáo dự án (theo tuần)",Quản lý dự án,0.5,240.0,108000000.0

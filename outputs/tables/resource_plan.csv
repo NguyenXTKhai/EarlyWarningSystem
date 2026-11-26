@@ -1,0 +1,8 @@
+﻿Role,Abbr,Source,Resp,Skill,Hours,Cost,From,To,Util,Peak
+Quản lý dự án,PM,Biệt phái từ Phòng Đào tạo,"Lập và kiểm soát kế hoạch, ngân sách, rủi ro; báo cáo Nhà tài trợ; điều phối các bên",PMP/kinh nghiệm quản lý dự án CNTT; MS Project; EVM,392.0,176400000.0,2026-09-07,2026-12-25,0.6125,1.0
+Business Analyst,BA,Biệt phái từ Trung tâm CNTT,"Khảo sát, đặc tả yêu cầu (SRS); thiết kế UI/UX; tài liệu người dùng; điều phối UAT",Phân tích nghiệp vụ giáo dục; BPMN; viết use case,272.0,95200000.0,2026-09-07,2026-12-25,0.425,1.0
+Data Engineer,DE,Trung tâm CNTT,"Trích xuất, làm sạch dữ liệu; ETL; hạ tầng; bảo mật và phân quyền dữ liệu","SQL, Python, ETL; quản trị CSDL; an toàn thông tin",258.0,98040000.0,2026-09-14,2026-12-25,0.403125,1.0
+Data Scientist,DS,Hợp đồng chuyên gia theo dự án,"EDA, xây dựng đặc trưng, mô hình, chọn ngưỡng, giải thích SHAP; API dự đoán","Machine learning, xử lý mất cân bằng lớp, đánh giá mô hình",256.0,102400000.0,2026-09-14,2026-12-25,0.4,1.0
+Lập trình viên,DEV,Trung tâm CNTT,Thiết kế kiến trúc; phát triển dashboard và API; tích hợp hệ thống; sửa lỗi,Web full-stack; REST API; tích hợp hệ thống,292.0,102200000.0,2026-09-14,2026-12-25,0.45625,1.0
+Kiểm thử viên,QA,Hợp đồng theo dự án,"Kế hoạch và kịch bản kiểm thử; kiểm thử chức năng, hiệu năng, bảo mật; đảm bảo chất lượng",Kiểm thử phần mềm; tự động hóa; OWASP,120.0,33600000.0,2026-09-14,2026-12-25,0.1875,1.0
+Chuyên viên CTSV,CTSV,Phòng Công tác Sinh viên,Đại diện người dùng nghiệp vụ; thiết kế quy trình can thiệp; truyền thông; đào tạo,"Nghiệp vụ tư vấn, hỗ trợ sinh viên",164.0,37720000.0,2026-09-14,2026-12-18,0.25625,1.0

@@ -1,0 +1,11 @@
+﻿id,name,task,P,days_min,days_ml,days_max,cost_min,cost_ml,cost_max,Critical,EMV_days,EMV_cost_tr
+R01,Chất lượng dữ liệu đào tạo kém hơn dự kiến,4.2,0.4,2,3,6,0,0,0,True,1.47,6.81
+R02,Chậm phê duyệt DPIA / thỏa thuận chia sẻ dữ liệu cá nhân,2.7,0.25,2,4,8,0,5,15,True,1.17,5.07
+R03,Mô hình T1 không đạt tiêu chí nghiệm thu,5.2,0.2,2,4,7,0,0,0,True,0.87,2.77
+R04,Tích hợp với phần mềm quản lý đào tạo/tài chính chậm,6.4,0.3,3,5,10,10,20,40,True,1.8,17.51
+R05,Mua sắm hạ tầng máy chủ chậm hoặc tăng giá,6.1,0.3,1,2,5,5,12,25,False,0.8,6.63
+R06,Phát hiện lỗ hổng bảo mật nghiêm trọng khi kiểm thử,7.3,0.2,1,3,5,0,0,10,True,0.6,3.26
+R07,Cố vấn học tập tham gia đào tạo/UAT không đầy đủ,7.5,0.35,1,2,3,3,5,10,True,0.7,6.47
+R08,Mất nhân sự chủ chốt (Data Scientist),5.1,0.1,3,5,10,5,10,20,True,0.6,3.09
+R09,Suy giảm hiệu năng mô hình sau triển khai (data drift),,0.3,0,0,0,0,0,0,False,0.0,0.0
+R10,Thiên lệch mô hình / sinh viên phản đối bị gắn nhãn,,0.15,0,0,0,0,0,0,False,0.0,0.0

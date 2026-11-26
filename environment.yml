@@ -1,0 +1,26 @@
+name: ews-pm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  # Xử lý dữ liệu
+  - pandas
+  - numpy
+  - scipy
+  # Trực quan hóa (EDA, Pareto, S-curve, Monte Carlo, heatmap rủi ro)
+  - matplotlib
+  - seaborn
+  - plotly
+  # Học máy và giải thích mô hình
+  - scikit-learn
+  - imbalanced-learn     # xử lý mất cân bằng lớp (SMOTE)
+  - xgboost
+  - shap
+  # Notebook
+  - jupyterlab
+  - ipykernel
+  # Xuất bảng Excel/CSV để nhập vào MS Project
+  - openpyxl
+  # Dashboard sản phẩm (demo hệ thống EWS)
+  - streamlit
+  - pip

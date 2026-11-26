@@ -1,0 +1,4 @@
+Thời điểm,ROC-AUC,PR-AUC,Ngưỡng tối ưu,Recall @ngưỡng,Precision @ngưỡng,% SV bị cảnh báo
+T0 – Nhập học,0.838,0.752,0.48,0.718,0.624,0.369
+T1 – Sau HK1,0.911,0.875,0.43,0.824,0.736,0.359
+T2 – Sau HK2,0.936,0.907,0.42,0.852,0.788,0.347

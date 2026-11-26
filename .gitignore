@@ -1,0 +1,8 @@
+.vscode/
+backups/
+*.log
+dist/
+report/
+slides/
+slides_deck/
+__pycache__/

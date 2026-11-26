@@ -1,0 +1,21 @@
+﻿Sản phẩm,WBS,BCĐ,NTT,PM,BA,DE,DS,DEV,QA,CTSV,PĐT,CNTT,PC
+Điều lệ dự án,1.2,I,A,R,C,-,-,-,-,C,C,-,-
+Sổ đăng ký các bên liên quan,1.3,-,I,A,R,-,-,-,-,C,-,-,-
+Kế hoạch dự án và đường cơ sở,2.2–2.8,I,A,R,C,C,C,C,C,C,-,-,-
+DPIA và thỏa thuận chia sẻ dữ liệu,2.7,-,A,R,R,R,-,-,-,-,C,C,C
+Đặc tả yêu cầu phần mềm (SRS),3.2,-,I,A,R,C,C,C,C,C,C,-,-
+Kiến trúc và phương án tích hợp,3.3,-,-,A,I,R,C,R,-,-,-,C,-
+Quy trình can thiệp sinh viên,3.5,-,A,C,C,-,-,-,-,R,C,-,-
+Bộ dữ liệu sạch và quy trình ETL,4.1–4.5,-,-,A,I,R,C,-,-,-,C,C,-
+Mô hình dự đoán và ngưỡng cảnh báo,5.1–5.5,-,I,A,C,C,R,-,C,C,-,-,-
+Phê duyệt mô hình (M3),5.6,I,A,R,C,-,R,-,C,C,-,-,-
+Dashboard và dịch vụ dự đoán (API),6.2–6.3,-,-,A,C,C,R,R,C,-,-,-,-
+"Tích hợp hệ thống, phân quyền, bảo mật",6.4–6.5,-,-,A,-,R,-,R,C,-,C,C,C
+Kiểm thử hệ thống,7.1–7.3,-,-,A,C,C,C,R,R,-,-,-,-
+Tài liệu và đào tạo người dùng,7.4–7.5,-,I,A,R,-,C,-,-,R,-,-,-
+"Nghiệm thu người dùng (UAT, M5)",7.6,I,A,C,R,-,-,-,R,R,C,-,-
+Thí điểm và Go-live (M6),8.1–8.3,I,A,R,C,C,C,C,-,R,C,C,-
+Chuyển giao vận hành,8.5,-,I,A,-,R,R,C,-,C,-,C,-
+Báo cáo tình hình và EVM hằng tuần,10.1,I,I,A/R,C,C,C,C,C,C,-,-,-
+Phê duyệt yêu cầu thay đổi vượt thẩm quyền PM,10.1,A,R,R,C,-,-,-,-,-,-,-,-
+"Nghiệm thu, đóng dự án, bài học kinh nghiệm",9.1–9.3,I,A,R,R,R,R,R,R,R,C,C,-
