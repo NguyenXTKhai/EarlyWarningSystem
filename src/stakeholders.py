@@ -51,7 +51,7 @@ S = [
     ("S10", "Đoàn Thanh niên -- Hội Sinh viên", "Đoàn - Hội", "Nội bộ", 2, 3,
      "Phối hợp hỗ trợ SV khó khăn; truyền thông tích cực", "U", "S"),
     ("S11", "Bộ phận Pháp chế -- Thanh tra (bảo vệ dữ liệu)", "Pháp chế", "Nội bộ", 4, 2,
-     "Tuân thủ Nghị định 13/2023/NĐ-CP; có đánh giá tác động xử lý dữ liệu", "N", "S"),
+     "Tuân thủ Luật Bảo vệ dữ liệu cá nhân; có đánh giá tác động xử lý dữ liệu", "N", "S"),
     ("S12", "Nhà cung cấp phần mềm quản lý đào tạo", "NCC phần mềm", "Bên ngoài", 3, 2,
      "Phạm vi tích hợp rõ ràng; được thanh toán nếu phát sinh tùy biến", "N", "S"),
     ("S13", "Phụ huynh sinh viên", "Phụ huynh", "Bên ngoài", 1, 2,

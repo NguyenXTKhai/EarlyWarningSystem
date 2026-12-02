@@ -133,7 +133,7 @@ Chạy **toàn bộ** `notebooks/03_pm_quant.ipynb` từ đầu đến cuối (K
 | 2 | EMV từng rủi ro: $P \times (\overline{C} + \overline{d} \times c_{ngày})$ | `03_risk_emv.csv` |
 | 3 | Monte Carlo 10.000 lần (Beta-PERT, kèm sự kiện rủi ro), chỉ số găng, độ nhạy, kiểm tra mức dự phòng | `03_mc_summary.csv`, `03_sensitivity.csv`, hình 15–17 |
 | 4 | EVM và Earned Schedule tại 13/11/2026, dựa trên kịch bản giả lập R01, R03, R05 | `03_evm_status.csv`, `03_evm_weekly.csv`, hình 18 |
-| 5 | Phương án rút ngắn tiến độ: thuật toán tham lam, mỗi bước chọn công việc găng có chi phí/ngày thấp nhất | `03_crash_plan.csv` |
+| 5 | Phương án rút ngắn tiến độ: thuật toán tham lam, mỗi bước chọn công việc găng có chi phí/ngày thấp nhất, tính cho mốc còn trễ (Go-live trước, rồi đóng dự án) | `03_crash_plan.csv` |
 | 6 | Dữ liệu tiến độ để nhập vào MS Project | `03_msproject_status_1311.csv`, `03_evm_expected_msproject.csv` |
 | 7 | Phân tích lợi ích – chi phí: NPV, IRR, B/C, hoàn vốn, tornado | `03_npv_cashflow.csv`, `03_npv_tornado.csv`, hình 19 |
 | 8 | Tổng hợp các chỉ tiêu | `03_summary.csv` |
@@ -257,7 +257,7 @@ Sau khi chạy lại, các giá trị sau phải khớp với báo cáo. Phần 
 | Monte Carlo, chi phí | Dự phòng cần ở P80 là 126,5 tr; ngân sách 900 tr đạt mức tin cậy 79% | `03_mc_summary.csv` |
 | EVM tại 13/11 | PV 510,8; EV 492,8; AC 525,0 tr; SPI 0,965; CPI 0,939; SPI(t) 0,945 | `03_evm_status.csv` |
 | Dự báo | EAC 826,2 tr; kết thúc 31/12/2026 theo CPM, 01/01/2027 theo Earned Schedule | `03_evm_status.csv` |
-| Rút ngắn tiến độ | 4 bước, chi phí 16,5 tr, kết thúc lại đúng 25/12/2026 | `03_crash_plan.csv` |
+| Rút ngắn tiến độ | 4 bước (7.2, 6.5, 7.3, 6.3), chi phí 18 tr; Go-live 18/12/2026, đóng dự án 25/12/2026; EAC sau phục hồi 844,2 tr | `03_crash_plan.csv` |
 | Tài chính | NPV 7.624 tr; IRR 120%; B/C 2,48; hoàn vốn 1,62 năm; hòa vốn khi can thiệp thành công 10,1% | `03_npv_cashflow.csv` |
 | MS Project và notebook | Chênh lệch BCWS/BCWP/ACWP ≈ 0 | Kết quả in ra ở bước 4 |
 

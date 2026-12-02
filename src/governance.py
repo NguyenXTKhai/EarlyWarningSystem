@@ -119,7 +119,7 @@ box(5, 5.6, 4.4, 0.7, "Ban chỉ đạo dự án\nHiệu trưởng (chủ tịch
 box(5, 4.5, 3.6, 0.6, "Nhà tài trợ: Phó Hiệu trưởng phụ trách Đào tạo", fc="#e6f0fc", bold=True)
 box(5, 3.4, 2.6, 0.6, "Quản lý dự án (PM)", fc="#2a78d6", ec="#2a78d6", bold=True)
 ax.texts[-1].set_color("#ffffff")
-box(1.3, 4.5, 2.3, 0.75, "Tổ tư vấn\nPháp chế (DPIA, NĐ 13)", ec="#898781")
+box(1.3, 4.5, 2.3, 0.75, "Tổ tư vấn\nPháp chế (DPIA)", ec="#898781")
 box(8.7, 4.5, 2.3, 0.75, "Đơn vị vận hành\nTrung tâm CNTT", ec="#898781")
 line(5, 5.25, 5, 4.8); line(5, 4.2, 5, 3.7); line(2.45, 4.5, 3.2, 4.5, ":"); line(6.8, 4.5, 7.55, 4.5, ":")
 groups = [(1.6, "Nhóm nghiệp vụ", ["BA – Business Analyst", "CTSV – Chuyên viên CTSV"]),

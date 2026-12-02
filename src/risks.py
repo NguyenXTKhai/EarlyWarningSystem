@@ -28,7 +28,7 @@ RISKS = [
          trigger="Tỷ lệ bản ghi lỗi > 5% sau lần trích xuất đầu; 4.2 chưa đạt 50% sau 2 ngày",
          status="Đã xảy ra: 4.2 kéo dài 4 → 7 ngày"),
     dict(id="R02", cat="Pháp lý", name="Chậm phê duyệt DPIA / thỏa thuận chia sẻ dữ liệu cá nhân",
-         cause="Nghị định 13/2023/NĐ-CP yêu cầu đánh giá tác động xử lý dữ liệu cá nhân; nhiều đơn vị phải ký",
+         cause="Luật Bảo vệ dữ liệu cá nhân yêu cầu đánh giá tác động xử lý dữ liệu cá nhân; nhiều đơn vị phải ký",
          effect="Chưa được trích xuất dữ liệu thật, trễ M1 và chuỗi dữ liệu",
          P=0.25, task="2.7", days=(2, 4, 8), cost=(0, 5, 15), owner="Quản lý dự án", strategy="Giảm thiểu",
          response="Nộp hồ sơ DPIA ngay sau M0; phát triển song song trên dữ liệu ẩn danh; Nhà tài trợ chủ trì ký kết",
@@ -180,7 +180,7 @@ if __name__ == "__main__":
 \section{Quản lý rủi ro (Risk Register)}
 \label{sec:risk}
 
-Rủi ro của dự án được nhận diện từ ba nguồn. Thứ nhất là kết quả phân tích dữ liệu ở Chương~\ref{chap:data}, vốn đã chỉ ra các vấn đề về chất lượng dữ liệu, mất cân bằng lớp và khả năng phân biệt nhóm \textit{Enrolled}. Thứ hai là hội thảo nhận diện rủi ro với đội dự án theo danh mục kiểm tra gồm dữ liệu, pháp lý, kỹ thuật, tích hợp, mua sắm và con người. Thứ ba là các ràng buộc pháp lý về bảo vệ dữ liệu cá nhân theo Nghị định 13/2023/NĐ-CP. Sau đó, mỗi rủi ro được phân tích \textbf{định tính} bằng ma trận xác suất -- tác động và \textbf{định lượng} bằng giá trị kỳ vọng (EMV) và mô phỏng Monte Carlo.
+Rủi ro của dự án được nhận diện từ ba nguồn. Thứ nhất là kết quả phân tích dữ liệu ở Chương~\ref{chap:data}, vốn đã chỉ ra các vấn đề về chất lượng dữ liệu, mất cân bằng lớp và khả năng phân biệt nhóm \textit{Enrolled}. Thứ hai là hội thảo nhận diện rủi ro với đội dự án theo danh mục kiểm tra gồm dữ liệu, pháp lý, kỹ thuật, tích hợp, mua sắm và con người. Thứ ba là các ràng buộc pháp lý về bảo vệ dữ liệu cá nhân theo Luật số 91/2025/QH15 và Nghị định 356/2025/NĐ-CP. Sau đó, mỗi rủi ro được phân tích \textbf{định tính} bằng ma trận xác suất -- tác động và \textbf{định lượng} bằng giá trị kỳ vọng (EMV) và mô phỏng Monte Carlo.
 
 \subsection{Thang đo xác suất và tác động}
 Chấm điểm rủi ro theo cảm tính dễ dẫn tới đánh giá thiếu nhất quán. Vì vậy, điểm tác động ở đây được suy ra từ chính các ước lượng định lượng theo thang ở Bảng~\ref{tab:risk-scale}: lấy mức cao hơn giữa tác động tiến độ và tác động chi phí, trong đó số ngày trễ đã được trừ đi thời gian dự trữ (float) của công việc bị ảnh hưởng. Riêng hai rủi ro vận hành và đạo đức (R09, R10) không đo được bằng ngày hay chi phí của dự án, nên được chấm điểm trực tiếp theo mức ảnh hưởng tới lợi ích và uy tín của Nhà trường.

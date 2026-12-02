@@ -569,7 +569,7 @@ E.append(r"""\begin{figure}[H]
 \end{figure}
 
 \subsection{Hành động khắc phục: rút ngắn tiến độ (crashing)}
-Mốc M7 gắn với kế hoạch năm học nên không thể dời (Mục~\ref{sec:risk}). Vì vậy dự án chọn cách rút ngắn (crashing) các công việc găng chưa thực hiện. Phương án được xây dựng theo từng bước: mỗi bước chọn công việc găng có chi phí rút ngắn một ngày thấp nhất, rồi tính lại mạng CPM, vì sau khi rút ngắn, đường găng có thể chuyển sang một nhánh khác.
+Cả hai mốc cuối đều không thể dời: M6 Go-live (18/12/2026) là mục tiêu O1 trong Điều lệ, còn M7 (25/12/2026) gắn với kế hoạch năm học (Mục~\ref{sec:risk}). Vì vậy dự án chọn cách rút ngắn (crashing) các công việc găng chưa thực hiện. Phương án được xây dựng theo từng bước: mỗi bước chọn, trong các công việc găng nằm trước Go-live, công việc có chi phí rút ngắn một ngày thấp nhất, rồi tính lại mạng CPM, vì sau khi rút ngắn, đường găng có thể chuyển sang một nhánh khác.
 
 \begin{table}[htbp]
 \centering
@@ -587,6 +587,7 @@ Mốc M7 gắn với kế hoạch năm học nên không thể dời (Mục~\ref
     >{\raggedright\arraybackslash}X
     >{\centering\arraybackslash}p{1.6cm}
     >{\centering\arraybackslash}p{1.85cm}
+    >{\centering\arraybackslash}p{1.85cm}
 }
 \toprule
 \textbf{Bước} &
@@ -594,14 +595,15 @@ Mốc M7 gắn với kế hoạch năm học nên không thể dời (Mục~\ref
 \textbf{Công việc} &
 \textbf{Biện pháp} &
 \shortstack{\textbf{Chi phí}\\\textbf{(tr VNĐ)}} &
-\shortstack{\textbf{Mốc kết}\\\textbf{thúc mới}} \\
+\shortstack{\textbf{Go-live}\\\textbf{mới}} &
+\shortstack{\textbf{Kết thúc}\\\textbf{mới}} \\
 \midrule
 """)
 for r in crash.itertuples(index=False):
-    E.append(f"{r[0]} & {r[1]} & {esc(r[2])}\n  & {esc(r[3]).replace('DEV', 'Dev')}\n  & {num(r[4])} & {r[5]} \\\\\n")
-cc, eac_rec = esc(summ["Chi phí rút ngắn để kịp 25/12 / EAC sau phục hồi"]).split(" / ")
+    E.append(f"{r[0]} & {r[1]} & {esc(r[2])}\n  & {esc(r[3]).replace('DEV', 'Dev')}\n  & {num(r[4])} & {r[5]} & {r[6]} \\\\\n")
+cc, eac_rec = esc(summ["Chi phí rút ngắn để kịp 18/12 và 25/12 / EAC sau phục hồi"]).split(" / ")
 E.append(r"\midrule")
-E.append(f"\\multicolumn{{4}}{{r}}{{\\textbf{{Tổng chi phí rút ngắn}}}}\n& \\textbf{{{num(crash.iloc[:, 4].sum())}}} & \\\\")
+E.append(f"\\multicolumn{{4}}{{r}}{{\\textbf{{Tổng chi phí rút ngắn}}}}\n& \\textbf{{{num(crash.iloc[:, 4].sum())}}} & & \\\\")
 E.append(r"""
 \bottomrule
 \end{tabularx}
@@ -616,7 +618,7 @@ over = list(pkg[pkg.pct > 5].index)
 over_txt = (f"gói {over[0]}" if len(over) == 1 else
             f"hai gói {over[0]} và {over[1]}" if len(over) == 2 else
             "các gói " + ", ".join(over[:-1]) + f" và {over[-1]}")
-E.append(f"Với tổng chi phí {num(crash.iloc[:, 4].sum())} triệu VNĐ, phương án đưa ngày hoàn thành về đúng 25/12/2026. Mức tăng chi phí theo từng gói lần lượt là "
+E.append(f"Với tổng chi phí {num(crash.iloc[:, 4].sum())} triệu VNĐ, phương án đưa Go-live về đúng 18/12/2026 và ngày hoàn thành về đúng 25/12/2026. Công việc 8.5 có chi phí rút ngắn thấp hơn (3{{,}}5 triệu VNĐ/ngày) nhưng không được chọn vì nằm sau Go-live: rút ngắn 8.5 chỉ kéo được ngày đóng dự án, còn Go-live vẫn trễ một ngày làm việc so với mục tiêu O1. Mức tăng chi phí theo từng gói lần lượt là "
          + ", ".join(f"gói {p} +{num(r.cost)} tr ({num(r.pct)}\\%)" for p, r in pkg.iterrows())
          + (f". Vì mức tăng ở {over_txt} vượt ngưỡng $\\pm 5\\%$ mà Điều lệ cho phép PM tự quyết, PM phải lập yêu cầu thay đổi (change request) trình Ban chỉ đạo phê duyệt trong báo cáo tình hình tuần 10, với nguồn chi lấy từ dự phòng rủi ro"
             if over else ". Các mức tăng nằm trong thẩm quyền $\\pm 5\\%$ của PM, nguồn chi từ dự phòng rủi ro")

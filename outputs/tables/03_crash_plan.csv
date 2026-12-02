@@ -1,5 +1,5 @@
-﻿Bước,WBS,Công việc,Biện pháp,Chi phí (tr),Kết thúc mới
-1,8.5,Chuyển giao vận hành và tài liệu vận hành,Chuyển giao song song với 9.1,3.5,30/12/2026
-2,7.2,"Kiểm thử chức năng, hiệu năng và bảo mật","Tăng ca QA, tự động hóa kiểm thử hồi quy",4.0,29/12/2026
-3,7.3,Sửa lỗi,DE + DEV làm thêm giờ,4.5,28/12/2026
-4,6.5,Phân quyền và bảo mật dữ liệu,Làm song song với kiểm thử phân quyền,4.5,25/12/2026
+﻿Bước,WBS,Công việc,Biện pháp,Chi phí (tr),Go-live mới,Kết thúc mới
+1,7.2,"Kiểm thử chức năng, hiệu năng và bảo mật","Tăng ca QA, tự động hóa kiểm thử hồi quy",4.0,23/12/2026,30/12/2026
+2,6.5,Phân quyền và bảo mật dữ liệu,Làm song song với kiểm thử phân quyền,4.5,22/12/2026,29/12/2026
+3,7.3,Sửa lỗi,DE + DEV làm thêm giờ,4.5,21/12/2026,28/12/2026
+4,6.3,Phát triển dịch vụ dự đoán (API),DS + DEV làm thêm giờ,5.0,18/12/2026,25/12/2026
