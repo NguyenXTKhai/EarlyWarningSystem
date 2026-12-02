@@ -196,7 +196,7 @@ python src/pack_report.py
 ```
 Script tạo `dist/report_overleaf/` và `dist/report_overleaf.zip`, chỉ gồm các hình được báo cáo dùng. Tải file zip lên Overleaf để biên dịch.
 
-**Về các file `.tex`:** các file trong `report/sections/` đã được chỉnh tay. Script chỉ ghi bản sinh tự động vào `report/sections/_generated/` để đối chiếu, không ghi đè bản chỉnh tay. Khi dữ liệu nguồn thay đổi, chạy lại script rồi chép phần số liệu thay đổi sang bản chỉnh tay. Hình và bảng CSV trong `outputs/` thì được ghi đè trực tiếp.
+**Về các file `.tex`:** script chỉ ghi bản sinh tự động vào `report/sections/_generated/` để đối chiếu, không ghi đè `report/sections/`. Riêng `report_pm.py` đã được đồng bộ câu chữ với báo cáo, nên với dữ liệu hiện tại `_generated/schedule_cost.tex` và `_generated/monitoring_evm.tex` giống hệt bản trong `report/sections/` (kiểm tra bằng `diff`). Khi dữ liệu nguồn thay đổi, chạy lại script rồi chép hai file đó sang `report/sections/`; nếu sửa câu chữ trong báo cáo thì sửa cả trong script. Hình và bảng CSV trong `outputs/` thì được ghi đè trực tiếp.
 
 ### Tóm tắt lệnh
 

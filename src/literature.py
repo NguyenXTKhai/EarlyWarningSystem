@@ -47,6 +47,7 @@ SELECTED = {
     # --- phương pháp
     "lundberg2017": "10.48550/arxiv.1705.07874",
     "wohlin2014": "10.1145/2601248.2601268",
+    "malcolm1959": "10.1287/opre.7.5.646",   # PERT: t_e = (O+4M+P)/6, sigma = (P-O)/6
 }
 
 
